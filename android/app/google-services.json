@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "324970624099",
+    "project_id": "prayer-five",
+    "storage_bucket": "prayer-five.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:324970624099:android:3ba6231ddeea6f225f7456",
+        "android_client_info": {
+          "package_name": "com.example.prayer_five"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAtm7j1lFoAq5lsUX7d4bT3ZOImWaU8Fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
